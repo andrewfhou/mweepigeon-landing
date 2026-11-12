@@ -61,7 +61,9 @@ Finally, endgame. This is by no means a unique problem, we ran into it in nearly
 3. A 'fence'. The seekers have to state they're starting one, then physically trace out a boundary, upon which they learn if the hiders are inside or outside. I think this one maintains the transit 'spirit' of the game, might encourage bus use more, and I'm hopeful that it can be used in a granular way for endgame as well as be an interesting option in the macro-game. We're starting this off as a draw 2 pick 1 and might make it cheaper, it's a more flexible radar but with a significant travel cost, though the travel cost is less in endgame when its most useful.
 4. A 'tripwire'. Basically a variant on the 'same street' matching question, but instead you can pick either three or five parallel streets, and hiders say if their closest street is any of those. I've tentatively costed this one as a draw 4 pick 1, as slightly better than the street matching question, but it might be able to drop down to draw 3 pick 1. My hope is that this can be used to help chop up an endgame hiding zone, especially with DC's odd pseudo-grid. I don't anticipate it being too useful in the macro-game
 
-Anyways that's all! If you have any ideas I should be considering please shoot me an email at mweepigeon@gmail.com! Or if you're interested in joining us for the next DMV hide and seek! Or just if you wanna chat! I love yapping. You can message me on Discord or my other socials too, if you prefer, I'm mweepigeon everywhere.
+Anyways that's all! If you have any ideas I should be considering please shoot me an email at mweepigeon@gmail.com! Or just if you wanna chat! I love yapping. You can message me on Discord or my other socials too, if you prefer, I'm mweepigeon everywhere.
+
+If you happen to be in the area, I've [spun up a Discord server](https://discord.com/invite/4rN2CbQfzb) for organizing games within my group. Feel free to join!
 
 ---
 
