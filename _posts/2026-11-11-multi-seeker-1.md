@@ -71,6 +71,7 @@ If you happen to be in the area, I've [spun up a Discord server](https://discord
 
 These are the maps and documents I've compiled for playing the game. I've cleaned things up finally and put a lot of our various customizations and references into a single doc
 - [DC + VA Game Map](https://www.google.com/maps/d/u/1/edit?mid=1m7uxYNhAd_nhCl39WKcN4V6TXpYJEPY&usp=sharing). Includes waypoints for question POIs (except parks)
+	- ["Printable" map](https://drive.google.com/file/d/1nc4LZPlgs2IU3p9QO4cReFYuEwBzr5No/view?usp=sharing). It's a JPG with a downtown inset and legend, I print it as an 18x24 architectural diagram from FedEx
 - [DC + VA Game Reference](https://www.google.com/maps/d/u/1/edit?mid=1m7uxYNhAd_nhCl39WKcN4V6TXpYJEPY&usp=sharing). Contains our customizations (such as hiding time) and various clarifications, as well as an annotated seeker question reference that clarifies and removes irrelevant questions.
 - [Multi-seeker Rules Reference](https://docs.google.com/document/d/1rvFx679xhKcKLzqjpgWuMOem-G40HdlBKs-iLJN4FAE/edit?usp=sharing). The doc defining the rules for our multi-seeker game. Very much a work in progress
 
